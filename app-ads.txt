@@ -1,2 +1,1 @@
-# app-ads.txt for mhgames.app
-# AdMob publisher ID not set yet. Add the line given by AdMob (Apps > app-ads.txt) before release.
+google.com, pub-2915761094991258, DIRECT, f08c47fec0942fa0
